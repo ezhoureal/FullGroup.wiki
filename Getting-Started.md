@@ -1,1 +1,0 @@
-3rd-party tools, libraries, SDKs, APIs
