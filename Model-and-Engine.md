@@ -1,3 +1,0 @@
-# Story map
-
-# Engine architecture
